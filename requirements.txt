@@ -1,0 +1,46 @@
+# Requirements para proyecto MYD - Terminal Web
+# Generado automáticamente basado en errores de importación
+
+# Web Framework
+flask>=2.3.0
+flask-cors>=4.0.0
+pyusb>=1.2.1
+num2words>=0.5.12
+requests>=2.31.0
+pyserial>=3.5
+numpy>=1.24.0
+pandas>=2.0.0
+python-dateutil>=2.8.2
+psutil>=5.9.0
+python-dotenv>=1.0.0
+cryptography>=41.0.0
+ujson>=5.8.0
+structlog>=23.1.0
+pytest>=7.4.0
+
+# Instala UNA POR UNA cada librería:
+pip install flask
+pip install pyusb
+pip install num2words
+pip install flask-cors
+pip install requests
+pip install pyserial
+pip install numpy
+pip install pandas
+pip install python-dateutil
+pip install psutil
+pip install python-dotenv
+pip install cryptography
+pip install ujson
+pip install structlog
+pip install pytest
+
+# Instala TODAS las librerías en un solo comando:
+pip install flask pyusb num2words flask-cors requests pyserial numpy pandas python-dateutil psutil python-dotenv cryptography ujson structlog pytest
+
+
+#  creado por 
+
+#backen "Domingo Torres 
+
+#Frontend Margarito Cisneros" 
